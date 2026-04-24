@@ -15,9 +15,9 @@ Font and CSS assets for [carrion.chat](https://carrion.chat) profile styling.
 
 Use this format:
 ```
-https://cdn.jsdelivr.net/gh/closethisworldopenthenext/lain-profile@main/<path>
+https://cdn.jsdelivr.net/gh/closethisworldopenthenext/lainprofile@main/<path>
 ```
 
 ### Examples
-- `https://cdn.jsdelivr.net/gh/closethisworldopenthenext/lain-profile@main/fonts/narrowband-prime/NarrowbandPrimeICGRegular.ttf`
-- `https://cdn.jsdelivr.net/gh/closethisworldopenthenext/lain-profile@main/css/test.css`
+- `https://cdn.jsdelivr.net/gh/closethisworldopenthenext/lainprofile@main/fonts/narrowband-prime/NarrowbandPrimeICGRegular.ttf`
+- `https://cdn.jsdelivr.net/gh/closethisworldopenthenext/lainprofile@main/css/test.css`
